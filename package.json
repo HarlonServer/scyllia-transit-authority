@@ -1,0 +1,10 @@
+{
+  "name": "scyllia-transit-authority",
+  "version": "1.0.0",
+  "description": "The repository for the Scyllia Transit Authority (STA), the public transport operator within the region of Scyllia.",
+  "author": "Harlon City Server",
+  "license": "MIT",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}
